@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">M-Hike App</string>
+    <string name="add_hike">Add Hike</string>
+    <string name="hike_name">Name of Hike</string>
+    <string name="location">Location</string>
+    <string name="date">Date</string>
+    <string name="parking_available">Parking Available</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="length_of_hike">Length of Hike (km)</string>
+    <string name="difficulty">Difficulty</string>
+    <string name="description">Description</string>
+    <string name="trail_condition">Trail Condition</string>
+    <string name="recommended_gear">Recommended Gear</string>
+    <string name="add_photo">Add Photo</string>
+    <string name="save">Save</string>
+    <string name="select_date">Select Date</string>
+    <string name="get">Get</string>
+    <string name="add_a_photo">Add a Photo</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="choose_from_gallery">Choose from Gallery</string>
+    <string name="cancel">Cancel</string>
+    <string name="search_for_a_hike">Search for a hike...</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="add_observation">Add Observation</string>
+    <string name="observation">Observation</string>
+    <string name="select_time">Select Time</string>
+    <string name="additional_comments">Additional Comments</string>
+    <string name="update">Update</string>
+    <string name="unable_to_get_location">Unable to get location</string>
+    <string name="error_creating_image_file">Error creating image file</string>
+    <string name="camera_permission_required">Camera permission is required to take photos</string>
+    <string name="location_permission_required">Location permission is required to get your current location</string>
+    <string name="please_fill_in_all_required_fields">Please fill in all required fields.</string>
+    <string name="please_enter_a_valid_number_for_the_length">Please enter a valid number for the length.</string>
+    <string name="hike_saved_successfully">Hike saved successfully</string>
+    <string name="error_saving_hike">Error saving hike.</string>
+    <string name="hike_updated_successfully">Hike updated successfully</string>
+    <string name="error_updating_hike">Error updating hike.</string>
+    <string name="an_unexpected_error_occurred_while_saving_the_hike">An unexpected error occurred while saving the hike.</string>
+
+    <string-array name="difficulty_levels">
+        <item>Easy</item>
+        <item>Medium</item>
+        <item>Hard</item>
+        <item>Expert</item>
+    </string-array>
+</resources>

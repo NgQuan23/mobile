@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">M-Hike App</string>
+    <string name="add_hike">Thêm chuyến đi</string>
+    <string name="hike_name">Tên chuyến đi</string>
+    <string name="location">Địa điểm</string>
+    <string name="date">Ngày đi</string>
+    <string name="parking_available">Có chỗ đỗ xe</string>
+    <string name="yes">Có</string>
+    <string name="no">Không</string>
+    <string name="length_of_hike">Độ dài (km)</string>
+    <string name="difficulty">Độ khó</string>
+    <string name="description">Mô tả</string>
+    <string name="trail_condition">Tình trạng đường mòn</string>
+    <string name="recommended_gear">Trang bị đề xuất</string>
+    <string name="add_photo">Thêm ảnh</string>
+    <string name="save">Lưu</string>
+    <string name="select_date">Chọn ngày</string>
+    <string name="get">Lấy</string>
+    <string name="add_a_photo">Thêm ảnh</string>
+    <string name="take_photo">Chụp ảnh</string>
+    <string name="choose_from_gallery">Chọn từ album</string>
+    <string name="cancel">Hủy</string>
+</resources>

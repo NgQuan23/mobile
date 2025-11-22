@@ -1,0 +1,21 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MHikeApp.HikeEntryPage"
+             Title="Hike Details">
+    <StackLayout Margin="20">
+        <Entry Placeholder="Name" Text="{Binding Name}" />
+        <Entry Placeholder="Location" Text="{Binding Location}" />
+        <DatePicker Date="{Binding Date}" />
+        <StackLayout Orientation="Horizontal">
+            <Label Text="Parking Available" />
+            <Switch IsToggled="{Binding ParkingAvailable}" />
+        </StackLayout>
+        <Entry Placeholder="Length (km)" Text="{Binding Length}" Keyboard="Numeric" />
+        <Entry Placeholder="Difficulty" Text="{Binding Difficulty}" />
+        <Entry Placeholder="Description" Text="{Binding Description}" />
+        <Entry Placeholder="Trail Condition" Text="{Binding TrailCondition}" />
+        <Entry Placeholder="Recommended Gear" Text="{Binding RecommendedGear}" />
+        <Button Text="Save" Clicked="OnSaveButtonClicked" />
+        <Button Text="Delete" Clicked="OnDeleteButtonClicked" />
+    </StackLayout>
+</ContentPage>
